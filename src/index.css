@@ -23,12 +23,22 @@ body {
 }
 
 html {
-  background: radial-gradient(circle farthest-corner at 0% 0%, var(--arcane-bg-start) 0, var(--arcane-bg-mid) 40%, var(--arcane-bg-end) 100%);
+  background: radial-gradient(
+    circle farthest-corner at 0% 0%,
+    var(--arcane-bg-start) 0,
+    var(--arcane-bg-mid) 40%,
+    var(--arcane-bg-end) 100%
+  );
   background-repeat: no-repeat;
 }
 
 body {
-  background: radial-gradient(circle farthest-corner at 0% 0%, var(--arcane-bg-start) 0, var(--arcane-bg-mid) 40%, var(--arcane-bg-end) 100%);
+  background: radial-gradient(
+    circle farthest-corner at 0% 0%,
+    var(--arcane-bg-start) 0,
+    var(--arcane-bg-mid) 40%,
+    var(--arcane-bg-end) 100%
+  );
   background-repeat: no-repeat;
 }
 
@@ -40,7 +50,9 @@ body {
   color: var(--arcane-muted-70);
   @apply inline-flex items-center justify-center transition-colors transition-transform duration-200 ease-out hover:scale-105 focus:scale-105;
 }
-.icon-link:hover { color: var(--arcane-muted); }
+.icon-link:hover {
+  color: var(--arcane-muted);
+}
 
 .icon-link > svg {
   width: 18px;
@@ -54,59 +66,119 @@ body {
   }
 }
 
-.app-root { @apply min-h-[100svh] md:min-h-[100dvh] w-screen overflow-x-hidden transition-colors duration-500; color: var(--arcane-fg); }
+.app-root {
+  @apply min-h-[100svh] md:min-h-[100dvh] w-screen overflow-x-hidden transition-colors duration-500;
+  color: var(--arcane-fg);
+}
 
 .layout-container {
   @apply mx-auto max-w-5xl px-6 py-6 md:py-10;
 }
 
-.layout-grid { @apply grid md:grid-cols-[minmax(0,230px)_minmax(0,1fr)] min-h-full; gap: var(--space-grid); }
+.layout-grid {
+  @apply grid md:grid-cols-[minmax(0,230px)_minmax(0,1fr)] min-h-full;
+  gap: var(--space-grid);
+}
 
-.layout-aside { @apply flex flex-col md:sticky md:top-10 self-start order-1 md:order-1; gap: var(--space-aside); }
+.layout-aside {
+  @apply flex flex-col md:sticky md:top-10 self-start order-1 md:order-1;
+  gap: var(--space-aside);
+}
 
-.layout-main { @apply flex flex-col min-h-full order-2 md:order-2; gap: var(--space-main); }
+.layout-main {
+  @apply flex flex-col min-h-full order-2 md:order-2;
+  gap: var(--space-main);
+}
 
 .name {
   @apply font-sans text-4xl md:text-3xl font-semibold tracking-tight leading-tight;
 }
 
-.role { @apply font-sans text-xs uppercase tracking-[0.15em]; color: var(--arcane-title); }
+.role {
+  @apply font-sans text-xs uppercase tracking-[0.15em];
+  color: var(--arcane-title);
+}
 
-.company-line { @apply font-sans text-xs md:text-sm; color: var(--arcane-ambient); }
-.company-link { @apply underline underline-offset-4 decoration-transparent transition-colors; color: var(--arcane-muted); }
-.company-link:hover { color: var(--arcane-accent); text-decoration-color: var(--arcane-accent); }
+.company-line {
+  @apply font-sans text-xs md:text-sm;
+  color: var(--arcane-ambient);
+}
+.company-link {
+  @apply underline underline-offset-4 decoration-transparent transition-colors;
+  color: var(--arcane-muted);
+}
+.company-link:hover {
+  color: var(--arcane-accent);
+  text-decoration-color: var(--arcane-accent);
+}
 
-.lang-switch { @apply inline-flex gap-1 rounded-full p-1 border; border-color: var(--arcane-chip); }
+.lang-switch {
+  @apply inline-flex gap-1 rounded-full p-1 border;
+  border-color: var(--arcane-chip);
+}
 
 .lang-btn {
   @apply px-3 py-1 rounded-full transition-colors focus:outline-none;
 }
 
 
-.lang-btn-active-pl { background-color: var(--lang-pl-bg); color: var(--lang-pl-fg); }
+.lang-btn-active-pl {
+  background-color: var(--lang-pl-bg);
+  color: var(--lang-pl-fg);
+}
 
-.lang-btn-active-en { background-color: var(--lang-en-bg); color: var(--arcane-fg); }
+.lang-btn-active-en {
+  background-color: var(--lang-en-bg);
+  color: var(--arcane-fg);
+}
 
-.lang-btn-inactive { @apply hover:bg-[#3e364c]; }
+.lang-btn-inactive {
+  @apply hover:bg-[#3e364c];
+}
 
-.section { @apply pt-6 md:pt-8 border-t; border-color: var(--arcane-sep-40); }
+.section {
+  @apply pt-6 md:pt-8 border-t;
+  border-color: var(--arcane-sep-40);
+}
 
-.section-title { @apply text-xs tracking-[0.25em] mb-4 md:mb-6 uppercase; color: var(--arcane-title); }
+.section-title {
+  @apply text-xs tracking-[0.25em] mb-4 md:mb-6 uppercase;
+  color: var(--arcane-title);
+}
 
-.tabs-bar { @apply flex gap-3 md:gap-1 border-b md:border-b; border-color: var(--arcane-chip); }
+.tabs-bar {
+  @apply flex gap-3 md:gap-1 border-b md:border-b;
+  border-color: var(--arcane-chip);
+}
 
-.tab { @apply px-3 py-1 text-[11px] md:text-xs rounded-full md:rounded-t-md cursor-pointer transition-colors border md:border md:border-transparent md:border-b-0; border-color: var(--arcane-sep-40); color: var(--arcane-muted); }
-.tab:hover { color: var(--arcane-accent); }
+.tab {
+  @apply px-3 py-1 text-[11px] md:text-xs rounded-full md:rounded-t-md cursor-pointer transition-colors border md:border md:border-transparent md:border-b-0;
+  border-color: var(--arcane-sep-40);
+  color: var(--arcane-muted);
+}
+.tab:hover {
+  color: var(--arcane-accent);
+}
 
-.tab-active { color: var(--arcane-accent); @apply md:border md:border-b-0; border-color: var(--arcane-chip); }
+.tab-active {
+  color: var(--arcane-accent);
+  @apply md:border md:border-b-0;
+  border-color: var(--arcane-chip);
+}
 
 .project-title {
   @apply text-sm md:text-base font-medium leading-snug min-h-[1.25rem] md:min-h-[1.5rem];
 }
 
-.project-desc { @apply text-base md:text-base leading-relaxed; color: var(--arcane-fg); }
+.project-desc {
+  @apply text-base md:text-base leading-relaxed;
+  color: var(--arcane-fg);
+}
 
-.project-tech { @apply text-sm md:text-sm; color: var(--arcane-muted-80); }
+.project-tech {
+  @apply text-sm md:text-sm;
+  color: var(--arcane-muted-80);
+}
 
 .project-links {
   @apply flex gap-4 text-base mt-1;
@@ -121,10 +193,18 @@ body {
   text-decoration-color: var(--arcane-accent);
 }
 
-.project-image { @apply w-full aspect-video rounded-lg shadow-sm overflow-hidden border border-white/10; }
+.project-image {
+  @apply w-full aspect-video rounded-lg shadow-sm overflow-hidden border border-white/10;
+}
 
-.about-sep { @apply border-t; border-color: var(--arcane-sep-40); }
-.footer-text { @apply text-[11px] md:text-xs; color: var(--arcane-ambient); }
+.about-sep {
+  @apply border-t;
+  border-color: var(--arcane-sep-40);
+}
+.footer-text {
+  @apply text-[11px] md:text-xs;
+  color: var(--arcane-ambient);
+}
 
 :root {
   --arcane-fg: #f3ede4;
